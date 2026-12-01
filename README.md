@@ -28,6 +28,17 @@ updated: "2023-03-20 22:07"
 
 <video autoplay="autoplay" loop="loop" id="video" x-webkit-airplay="true" webkit-playsinline="true" muted=""><source src="https://user-images.githubusercontent.com/72023275/198887920-575d0735-2433-41ff-8960-3c7bacbdf532.mp4" type="video/mp4"></video>
 
+## 🟡 推荐：Morz —— 约 10 MB 的本地 Markdown 编辑器
+
+> **想轻量写作时，可以试试 [Morz](https://github.com/cumany/Morz)。**
+> Rust + Tauri 2 构建，体积约 10 MB、冷启动 3 秒内；Typora 式的所见即所得写作手感，同时保留 Obsidian 式的双链、标签和 Markdown 语法。用 Blue Topaz 配色也能直接写。
+
+![Morz 暗色主题预览](assets/morz/morz_dark_poster.png)
+
+![Morz 搭配 Blue Topaz 暗色配色](assets/morz/morz-blue-topaz-dark.jpg)
+
+官网 <https://morz.app> ｜ 下载 [GitHub Releases](https://github.com/cumany/Morz/releases)
+
 ## Compatible with Obsidian 1.0 !!
 ## 💡引言
 This Vault contains the basic functions of Obsidian and has built-in common Obsidian plugins.
